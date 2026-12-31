@@ -66,6 +66,11 @@ class Post(unittest.TestCase):
             with self.subTest(occ=occ, change=change):
                 self.assertTrue(make(occ, **change)[0])
 
+    def test_own_date_is_allowed_with_a_warning(self):
+        errors, warnings = make("SD-2027-CCAM")
+        self.assertEqual(errors, [])
+        self.assertTrue(warnings)
+
     def test_moon_dependent_warns(self):
         errors, warnings = make("SD-2027-FITR")
         self.assertEqual(errors, [])

@@ -31,6 +31,7 @@ No answer means no post. Never treat silence, an old yes, or a yes to another po
 - `verified`: read on the official or gazetted source shown.
 - `moon_dependent`: may move. Publish only after Bangladesh's moon-sighting decision. Prepare for both possible days.
 - `unverified`: usual date only. **Never publish until it is confirmed** and the calendar is changed to `verified`.
+- `own_date`: an awareness month or our own campaign. We chose the posting date, so there is nothing to confirm. Never call it an official day.
 - Recheck every date each year. The holiday list comes from the Ministry of Public Administration; national days from the Cabinet Division circular.
 - Never invent a date, theme, number or quotation. If the year's theme is not announced, leave it out.
 - `informal` and `awareness_month` occasions must not be called WHO, UN or government days.

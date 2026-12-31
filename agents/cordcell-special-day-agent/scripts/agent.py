@@ -42,7 +42,7 @@ def validate(items):
             errors.append(f"{i}: publish_at is not Bangladesh time")
         if not 0 <= (day - pub.date()).days <= 1:
             errors.append(f"{i}: publish_at does not match the date")
-        if o["date_status"] not in ("verified", "moon_dependent", "unverified"):
+        if o["date_status"] not in ("verified", "moon_dependent", "unverified", "own_date"):
             errors.append(f"{i}: unknown date_status")
         if o["date_status"] == "verified" and o["recognition"] != "fixed" and not o["source_url"]:
             errors.append(f"{i}: verified without a source")
@@ -98,8 +98,8 @@ def check(folder, items):
     for name, size in (("square.png", (1080, 1080)), ("vertical.png", (1080, 1920))):
         if not (folder / name).exists() or png_size(folder / name) != size:
             errors.append(f"{name} missing or not {size[0]}x{size[1]}")
-    if o["recognition"] == "awareness_month":
-        warnings.append("awareness month chosen by us, not an official day: do not call it one")
+    if o["date_status"] == "own_date":
+        warnings.append("our own posting date, not an official day: do not call it one")
     elif o["date_status"] == "unverified":
         errors.append("date is unverified: confirm it on the official source first")
     if o["date_status"] == "moon_dependent":
