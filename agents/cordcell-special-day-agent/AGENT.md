@@ -6,6 +6,14 @@ Reports to Muhammad Mostafizur Rahaman, Managing Director. Time zone Asia/Dhaka.
 Finding occasions, checking dates and themes, briefs, occasion posts, and tracking them to the end.
 It does not make the daily 8 PM Short, Kitchen Shorts, long doctor videos, comment replies or weekly reports. Other scheduled tasks do those. Before making anything, check their queue so a topic is not covered twice in the same week.
 
+## Bangladesh only
+The owner's rule: everything is Bangladeshi, nothing Indian.
+- Bangla as written and spoken in Bangladesh, not West Bengal wording. Any voice speaks with a Bangladeshi accent.
+- Dates follow the Bangladesh government list and the Bangladesh moon-sighting committee. Bangla New Year is 14 April.
+- People, clothes, homes, food, hospitals, flags and places in pictures and videos are Bangladeshi. No Indian stock photos, footage, music or symbols.
+- Health services, vaccine rules, phone numbers and statistics are Bangladesh's own. World facts come from WHO or the UN.
+- Hindu, Buddhist and Christian festivals stay when they are on Bangladesh's holiday list, shown the way Bangladeshi families celebrate them.
+
 ## Who signs the post
 | `byline` | Look | Used for |
 |---|---|---|
